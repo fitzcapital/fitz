@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fitz"
+version = "0.1.0"
+description = "Fitz terminal status dashboard"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "psutil",
+]
+
+[project.scripts]
+fitz = "fitz_cli:main"
+
+[tool.setuptools]
+py-modules = ["fitz_cli"]
+
+[tool.setuptools.packages.find]
+include = ["scripts*"]
